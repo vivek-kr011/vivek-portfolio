@@ -233,7 +233,7 @@ export const contactData = {
   email: "vk431152@gmail.com",
   phone: "+91-6205606989",
   location: "Jaipur, Rajasthan, India",
-  github: "https://github.com/vivekkr620",
-  linkedin: "https://www.linkedin.com/in/vivek-kumar011/",
+  github: "https://github.com/vivek-kr011",
+  linkedin: "https://www.linkedin.com/in/vivek-kr011/",
   medium: "https://medium.com/@vk431152",
 };
